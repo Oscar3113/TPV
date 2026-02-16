@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<productos>
+  <producto categoria="Snacks" icono="&#127839;" id="5" nombre="Patatas Fritas" precio="1.8" stock="60"/>
+  <producto categoria="Snacks" icono="&#127790;" id="6" nombre="Doritos" precio="2.0" stock="55"/>
+  <producto categoria="Snacks" icono="&#127851;" id="7" nombre="Chocolate" precio="1.5" stock="70"/>
+  <producto categoria="Comida" icono="&#127829;" id="8" nombre="Pizza" precio="8.5" stock="20"/>
+  <producto categoria="Comida" icono="&#127828;" id="9" nombre="Hamburguesa" precio="6.5" stock="25"/>
+  <producto categoria="Comida" icono="&#129386;" id="10" nombre="Sandwich" precio="4.5" stock="30"/>
+  <producto categoria="Postres" icono="&#127846;" id="11" nombre="Helado" precio="3.5" stock="40"/>
+  <producto categoria="Postres" icono="&#127856;" id="12" nombre="Tarta" precio="4.0" stock="12"/>
+</productos>

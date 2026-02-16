@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<categorias>
+  <categoria color="#10B981" id="2" nombre="Snacks"/>
+  <categoria color="#F59E0B" id="3" nombre="Comida"/>
+  <categoria color="#EF4444" id="4" nombre="Postres"/>
+</categorias>
